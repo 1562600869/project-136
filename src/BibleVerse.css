@@ -1,0 +1,168 @@
+.bible-verse {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 2rem;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.bible-verse__title {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 0.25rem;
+}
+
+.bible-verse__subtitle {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.bible-verse__subtitle code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+/* Form */
+.bible-verse__form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.bible-verse__input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.bible-verse__input:focus {
+  border-color: #3498db;
+}
+
+.bible-verse__button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+  background-color: #3498db;
+  color: white;
+}
+
+.bible-verse__button:hover:not(:disabled) {
+  background-color: #2980b9;
+}
+
+.bible-verse__button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.bible-verse__button--clear {
+  background-color: #95a5a6;
+}
+
+.bible-verse__button--clear:hover {
+  background-color: #7f8c8d;
+}
+
+/* Status messages */
+.bible-verse__status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.bible-verse__status--loading {
+  background: #eaf4fd;
+  color: #2980b9;
+}
+
+.bible-verse__status--error {
+  background: #fdecea;
+  color: #c0392b;
+}
+
+.bible-verse__error-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #c0392b;
+  color: white;
+  font-weight: bold;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+/* Spinner */
+.bible-verse__spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #bde0f7;
+  border-top-color: #3498db;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Result */
+.bible-verse__result {
+  background: #fdfdfd;
+  border: 1px solid #ecf0f1;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.bible-verse__reference {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin: 0 0 0.25rem;
+}
+
+.bible-verse__translation {
+  font-size: 0.8rem;
+  color: #95a5a6;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bible-verse__text {
+  line-height: 1.8;
+}
+
+.bible-verse__verse {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+  color: #34495e;
+}
+
+.bible-verse__verse-num {
+  color: #3498db;
+  font-weight: bold;
+  margin-right: 4px;
+  font-size: 0.75em;
+  vertical-align: super;
+}
